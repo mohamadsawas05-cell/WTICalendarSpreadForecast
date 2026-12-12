@@ -1,0 +1,8 @@
+# Course data is licensed and must not be committed
+*.xlsx
+*.xls
+
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store
+.venv/

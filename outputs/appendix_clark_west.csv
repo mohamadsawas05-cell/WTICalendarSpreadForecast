@@ -1,0 +1,7 @@
+,t,p (one-sided)
+"Main vs zero change, validation",1.7392062259925811,0.04099924735937177
+"Spread only vs zero change, validation",1.76759290582444,0.03856449242806059
+"Main vs spread only, validation",0.8328963356690473,0.20245159822513847
+"Main vs zero change, evaluation",1.893189592006012,0.029166330510021377
+"Spread only vs zero change, evaluation",1.842063892233566,0.032732902324653534
+"Main vs spread only, evaluation",0.632006618927876,0.2636912760776854
